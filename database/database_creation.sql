@@ -1,0 +1,7 @@
+CREATE DATABASE EventProDB;
+GO
+
+USE EventProDB;
+GO
+
+SELECT DB_NAME() AS CurrentDatabase;
